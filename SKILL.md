@@ -238,3 +238,12 @@ Results can have these `kind` values:
 `theorem`, `definition`, `lemma`, `instance`, `axiom`, `structure`, `inductive`, `abbrev`, `opaque`, `example`, `proofWanted`, `classInductive`
 
 For most physics queries, `theorem` and `definition` are the most common and useful.
+
+---
+
+## More
+
+- **Live search**: https://physlibsearch.net
+- **API docs**: https://physlibsearch.net/docs
+- **Skill repo**: https://github.com/Kernel-Science/physlibsearch-skill
+- **Source**: https://github.com/Kernel-Science/physlibsearch
